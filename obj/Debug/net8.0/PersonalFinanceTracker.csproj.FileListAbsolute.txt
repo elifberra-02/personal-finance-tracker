@@ -1,0 +1,14 @@
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/bin/Debug/net8.0/PersonalFinanceTracker
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/bin/Debug/net8.0/PersonalFinanceTracker.deps.json
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/bin/Debug/net8.0/PersonalFinanceTracker.runtimeconfig.json
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/bin/Debug/net8.0/PersonalFinanceTracker.dll
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/bin/Debug/net8.0/PersonalFinanceTracker.pdb
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/PersonalFinanceTracker.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/PersonalFinanceTracker.AssemblyInfoInputs.cache
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/PersonalFinanceTracker.AssemblyInfo.cs
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/PersonalFinanceTracker.csproj.CoreCompileInputs.cache
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/PersonalFinanceTracker.dll
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/refint/PersonalFinanceTracker.dll
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/PersonalFinanceTracker.pdb
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/PersonalFinanceTracker.genruntimeconfig.cache
+/Users/elifberraakdogan/Desktop/C# Console Uygulaması/PersonalFinanceTracker/obj/Debug/net8.0/ref/PersonalFinanceTracker.dll
